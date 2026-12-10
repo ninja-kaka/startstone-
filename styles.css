@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #dfdddae5;
+}
+.main {
+  background-color: #88acacee;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  align-items: center;
+}
+.second {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 30px;
+  font-display: white;
+}
+.one {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+  height: 40px;
+  margin: 10px;
+}
+.two {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  padding: 10px;
+  /* margin: 5px; */
+  gap: 30px;
+  background-color: #073452ec;
+}
+.container {
+  width: 500px;
+  height: 400px;
+}
+.container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.pp1 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  color: aliceblue;
+}
+.pa {
+  font-size: 15px;
+}
+.button {
+  width: 150px;
+  height: 45px;
+  background-color: blue;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.three {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  font-size: 25px;
+}
+.p {
+  margin-left: 150px;
+  margin-right: 150px;
+}
+.four {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+.container1 {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 50px;
+  width: 100%;
+  height: 200px;
+  margin-left: 100px;
+  margin-top: 10px;
+}
+.container1 img {
+  width: 100%;
+  height: 100%;
+  /* align-items: center; */
+}
+.five {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.six {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+}
+.seven {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;
+}
+.eight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+  height: 190px;
+}
+.nine {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 50px;
+}
+.container2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 500px;
+  margin-left: 10px;
+  margin-right: 30px;
+}
+.container2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ten {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+}

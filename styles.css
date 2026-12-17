@@ -167,6 +167,7 @@ body {
   align-items: center;
   margin-bottom: 20px;
   background-color: aquamarine;
+  object-fit: cover;
 }
 .eleven {
   display: flex;
@@ -208,6 +209,7 @@ body {
   margin-right: 10px;
   gap: 20px;
   height: 100%;
+  object-fit: cover;
 }
 .thrteen img {
   width: 100%;
@@ -222,6 +224,7 @@ body {
   text-align: center;
   height: 100%;
   gap: 20px;
+  object-fit: cover;
 }
 .fourteen img {
   width: 100%;
@@ -236,6 +239,7 @@ body {
   height: 100%;
   text-align: center;
   gap: 20px;
+  object-fit: cover;
 }
 .fivteen img {
   width: 100%;
